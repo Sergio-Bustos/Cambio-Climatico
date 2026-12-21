@@ -69,11 +69,11 @@ git clone https://github.com/Sergio-Bustos/Cambio-Climatico
 cd Cambio-Climatico
 ```
 
-Abre `frontend/html/index.html` con doble clic, o inicia un servidor local desde la raíz del proyecto (recomendado):
+Abre `index.html` en la raíz del proyecto con doble clic, o inicia un servidor local desde la raíz del proyecto (recomendado):
 
 ```bash
 python -m http.server 8000
-# luego visita http://localhost:8000/frontend/html/
+# luego visita http://localhost:8000/
 ```
 
 > 💡 En VS Code también funciona la extensión **Live Server**.
@@ -98,8 +98,9 @@ python -m http.server 8000
 
 ```
 Cambio-Climatico/
+├── index.html                # Página de inicio
 ├── frontend/
-│   ├── html/                 # Las siete páginas del sitio
+│   ├── html/                 # Las seis páginas de contenido
 │   ├── css/                  # styles.css y los estilos temáticos
 │   └── js/
 │       └── script.js         # Comportamiento e interactividad
