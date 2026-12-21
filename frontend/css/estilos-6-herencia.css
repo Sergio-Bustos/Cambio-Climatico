@@ -2,12 +2,12 @@
    Tipografía y menú al estilo de "Herencia Culinaria"
    (Archivo para títulos · Barlow para texto) con la paleta original
    de Cambio Climático. Se carga al final para tener prioridad.
-   Las fuentes viven en: font_archivo.woff2, font_b400/b500/b600.woff2
+   Las fuentes viven en resources/fonts/.
    ============================================================ */
-@font-face{font-family:"Archivo";src:url(font_archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-@font-face{font-family:"Barlow";src:url(font_b400.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Barlow";src:url(font_b500.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Barlow";src:url(font_b600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Archivo";src:url("../../resources/fonts/font_archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Barlow";src:url("../../resources/fonts/font_b400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Barlow";src:url("../../resources/fonts/font_b500.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Barlow";src:url("../../resources/fonts/font_b600.woff2") format("woff2");font-weight:600;font-display:swap}
 
 :root{
   --font-display:"Archivo","Arial Narrow",Impact,sans-serif;

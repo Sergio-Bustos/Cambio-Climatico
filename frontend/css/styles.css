@@ -1,7 +1,7 @@
 /* ============================================================
    CAMBIO CLIMÁTICO — hoja de estilos principal
    Está dividida en 5 archivos pequeños (se cargan en este orden).
-   Súbelos TODOS a la misma carpeta que los .html.
+   Esta hoja y sus archivos temáticos viven en frontend/css/.
    ============================================================ */
 @import url("estilos-1-base.css");
 @import url("estilos-2-menu-botones.css");
