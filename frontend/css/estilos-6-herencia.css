@@ -101,13 +101,14 @@ footer .footer-brand{font-size:1.4rem}
 
   .hero-band{padding-top:2rem}
   .hero-band .container,.page-header{width:100%}
-  h1{font-size:clamp(1.95rem,9.5vw,2.45rem)!important;line-height:.94}
-  h2{font-size:clamp(1.65rem,8.5vw,2.25rem)!important;line-height:.98}
-  h3{font-size:clamp(1.45rem,7.2vw,1.85rem)!important}
+  h1,h2,h3,h4,h5,h6{font-stretch:100%;letter-spacing:-.025em;max-width:100%;overflow-wrap:anywhere}
+  h1{font-size:clamp(1.7rem,8vw,2.25rem)!important;line-height:.98}
+  h2{font-size:clamp(1.45rem,6.5vw,1.85rem)!important;line-height:1.04}
+  h3{font-size:clamp(1.3rem,5.8vw,1.65rem)!important;line-height:1.08}
   h4{font-size:1.25rem}
   h5{font-size:1.12rem}
-  .heading-underline{overflow-wrap:normal;word-break:normal}
-  .heading-underline .w{max-width:100%}
+  .heading-underline{max-width:100%;overflow-wrap:anywhere}
+  .heading-underline .w{max-width:100%;overflow-wrap:anywhere}
   .lead{font-size:1.05rem!important;line-height:1.48}
   .hero-band .lead{margin-top:1.2rem}
   .hero-band .d-flex.flex-wrap{width:100%;gap:.75rem!important}
@@ -139,7 +140,7 @@ footer .footer-brand{font-size:1.4rem}
   .cta-block .btn{width:100%}
   .styled-list li{padding-left:1.55rem;font-size:1rem}
 
-  .accordion-button{font-size:1.08rem!important;gap:.8rem;padding-right:.1rem}
+  .accordion-button{font-size:1.08rem!important;font-stretch:100%;gap:.8rem;padding-right:.1rem}
   .accordion-button::after{font-size:1.9rem}
   .accordion-body{padding-right:0;font-size:1rem}
 
@@ -159,8 +160,9 @@ footer .footer-brand{font-size:1.4rem}
   .hd-marca{font-size:.66rem}
   .hd-marca::before{width:24px;height:24px}
   .icono-b,.hd .btn-theme-toggle{width:36px;height:36px}
-  h1{font-size:1.95rem!important}
-  h2{font-size:1.55rem!important}
+  h1{font-size:1.7rem!important}
+  h2{font-size:1.45rem!important}
+  h3{font-size:1.3rem!important}
   .stat-number{font-size:1.55rem!important}
   .carousel-control-prev,.carousel-control-next{width:2.5rem;height:2.5rem}
   .carousel-control-prev{right:2.5rem}
