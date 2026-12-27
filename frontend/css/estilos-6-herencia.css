@@ -85,3 +85,83 @@ footer .footer-brand{font-size:1.4rem}
 .stat-number{font-size:clamp(2rem,3.6vw,3.2rem);white-space:nowrap}
 .stat-unit{font-size:.5em;font-weight:800;letter-spacing:0;margin-left:.05em}
 @media (min-width:768px){main .row.g-3{--bs-gutter-x:clamp(2rem,4vw,3.5rem)}}
+
+/* Ajustes responsive globales */
+@media (max-width:575.98px){
+  :root{--gut:1rem;--hd:64px}
+
+  html,body{max-width:100%;overflow-x:hidden}
+  .hd-nav{display:none!important}
+  .hd-in{gap:6px;padding-inline:.75rem}
+  .hd-marca{gap:7px;font-size:.72rem}
+  .hd-marca::before{width:28px;height:28px}
+  .icono-b,.hd .btn-theme-toggle{width:38px;height:38px;border-radius:7px}
+  .icono-b svg{width:19px;height:19px}
+  .menu{padding-inline:1rem}
+
+  .hero-band{padding-top:2rem}
+  .hero-band .container,.page-header{width:100%}
+  h1{font-size:clamp(1.95rem,9.5vw,2.45rem)!important;line-height:.94}
+  h2{font-size:clamp(1.65rem,8.5vw,2.25rem)!important;line-height:.98}
+  h3{font-size:clamp(1.45rem,7.2vw,1.85rem)!important}
+  h4{font-size:1.25rem}
+  h5{font-size:1.12rem}
+  .heading-underline{overflow-wrap:normal;word-break:normal}
+  .heading-underline .w{max-width:100%}
+  .lead{font-size:1.05rem!important;line-height:1.48}
+  .hero-band .lead{margin-top:1.2rem}
+  .hero-band .d-flex.flex-wrap{width:100%;gap:.75rem!important}
+  .hero-band .d-flex.flex-wrap .btn{flex:1 1 100%;width:100%}
+  main.mt-5{margin-top:2.25rem!important}
+  main .mb-5{margin-bottom:3rem!important}
+  main .text-center.mb-4{margin-bottom:1.5rem!important}
+
+  .stat-number{font-size:clamp(1.65rem,8vw,2.1rem)!important;white-space:normal}
+  .stat-unit{display:inline;font-size:.48em}
+  .stat-label{font-size:.9rem;max-width:none}
+  main .row.g-3{--bs-gutter-x:.75rem}
+
+  .card-body{padding-top:1.1rem}
+  .card-title{line-height:1.08}
+  .card-text{font-size:.98rem;line-height:1.55}
+  .card-body > .d-flex.align-items-start.gap-3{flex-direction:column;gap:.8rem!important}
+
+  .carousel-caption{width:100%;padding:.9rem 1rem 1rem}
+  .carousel-caption h5{font-size:1.25rem!important;margin-bottom:.35rem}
+  .carousel-caption p{font-size:.88rem;line-height:1.45}
+  .carousel-item img{aspect-ratio:4/5}
+
+  .section-block{padding-left:1.2rem}
+  .section-block::before{width:4px}
+  .section-block p{font-size:1.02rem;line-height:1.55}
+  .cta-block{padding:1.7rem 1.25rem}
+  .cta-block h3{font-size:1.75rem!important}
+  .cta-block .btn{width:100%}
+  .styled-list li{padding-left:1.55rem;font-size:1rem}
+
+  .accordion-button{font-size:1.08rem!important;gap:.8rem;padding-right:.1rem}
+  .accordion-button::after{font-size:1.9rem}
+  .accordion-body{padding-right:0;font-size:1rem}
+
+  .stripes-hero{--sh:clamp(110px,30vw,150px)}
+  .stripes-thin{--sh:16px}
+
+  footer{padding:2.2rem 0 1.8rem}
+  footer .container{gap:.8rem!important;text-align:center}
+  footer .footer-brand{justify-content:center;font-size:1.25rem}
+  footer p{text-align:center!important}
+  footer p:last-child{text-align:center!important}
+}
+
+@media (max-width:359.98px){
+  :root{--gut:.75rem}
+  .hd-in{padding-inline:.5rem}
+  .hd-marca{font-size:.66rem}
+  .hd-marca::before{width:24px;height:24px}
+  .icono-b,.hd .btn-theme-toggle{width:36px;height:36px}
+  h1{font-size:1.95rem!important}
+  h2{font-size:1.55rem!important}
+  .stat-number{font-size:1.55rem!important}
+  .carousel-control-prev,.carousel-control-next{width:2.5rem;height:2.5rem}
+  .carousel-control-prev{right:2.5rem}
+}
