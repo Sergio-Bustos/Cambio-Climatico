@@ -99,7 +99,7 @@
   position: relative; display: inline-flex; align-items: center; justify-content: center;
   font-family: var(--font-display); font-weight: 800; font-size: 1.2rem; letter-spacing: .02em; line-height: 1.1;
   text-decoration: none; text-align: left;
-  background-repeat: no-repeat; background-position: left center; background-size: 0% 100%;
+  background-repeat: no-repeat; background-position: left center; background-size: 0% 100%; background-origin: border-box;
   transition: background-size .55s var(--ease), color .3s, border-color .3s;
 }
 .btn:hover { text-decoration: none; background-size: 100% 100%; }
